@@ -5,6 +5,23 @@ entries:
     url: publications.html
     content: |
       <ol>
+        <li>
+          <strong>It’s Not You, It’s the Math: Your Friends Are Probably More Important Than You</strong><br>
+          <em>Francesco Hrobat</em><br>
+          2026, Microthesis, LMS Newsletter, Issue 521 (December 2026), pp. 65–66<br>
+          <span class="paper-links"><a class="badge" href="https://www.lms.ac.uk/sites/default/files/inline-files/NLMS_521.v8.nocrop.pdf#page=65" target="_blank" rel="noopener">PDF</a> <button type="button" class="badge bib-copy" title="Copy BibTeX">BibTeX</button></span>
+          <pre class="bib-src" hidden>
+          @article{hrobat2026microthesis,
+            title   = {Microthesis: It's Not You, It's the Math: Your Friends Are Probably More Important Than You},
+            author  = {Hrobat, Francesco},
+            journal = {London Mathematical Society Newsletter},
+            number  = {521},
+            pages   = {65--66},
+            month   = {dec},
+            year    = {2026}
+          }
+          </pre>
+        </li>
         <li class="has-anim">
           <video class="paper-anim" src="assets/anims/EigSeq.mp4" muted loop playsinline preload="none" aria-label="Animation: a point p moves in a domain Omega and the matrix A(p) changes"></video>
           <strong>Solving a sequence of eigenvalue problems using snapshot and row subsampling</strong><br>

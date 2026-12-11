@@ -1,52 +1,5 @@
 [
  {
-  "name": "Advances in low rank and model reduction methods for PDEs",
-  "short": "Low rank & MOR (Rome)",
-  "url": "https://sites.google.com/uniroma1.it/wsmor/home",
-  "city": "Rome",
-  "country": "Italy",
-  "lat": 41.9,
-  "lon": 12.5,
-  "start": "2026-11-10",
-  "end": "2026-11-13",
-  "status": "confirmed",
-  "note": "Sapienza; Palitta's list says 11-13 Nov, the official site 10-13 Nov",
-  "deadlines": [
-   {
-    "type": "grants",
-    "label": "Financial support for PhD students and postdocs",
-    "date": "2026-08-31",
-    "url": "https://sites.google.com/uniroma1.it/wsmor/financial-support"
-   },
-   {
-    "type": "registration",
-    "label": "Registration (free, mandatory)",
-    "date": "2026-09-15",
-    "url": "https://sites.google.com/uniroma1.it/wsmor/registration"
-   }
-  ]
- },
- {
-  "name": "Mid-Atlantic Numerical Analysis Day 2026",
-  "short": "MANA Day 2026",
-  "url": "https://cst.temple.edu/department-mathematics/events/mid-atlantic-numerical-analysis-day",
-  "city": "Philadelphia",
-  "country": "USA",
-  "lat": 39.95,
-  "lon": -75.17,
-  "start": "2026-11-13",
-  "end": "2026-11-13",
-  "status": "confirmed",
-  "deadlines": [
-   {
-    "type": "contributed",
-    "label": "Talk submission",
-    "date": "2026-10-19",
-    "url": "https://cst.temple.edu/department-mathematics/events/mid-atlantic-numerical-analysis-day"
-   }
-  ]
- },
- {
   "name": "30th International Conference on Domain Decomposition Methods",
   "short": "DD30",
   "url": "https://ingenieria.bogota.unal.edu.co/DD30/",
@@ -120,10 +73,11 @@
    {
     "type": "registration",
     "label": "Registration (100 EUR)",
-    "date": "2026-11-15",
+    "date": "2026-12-13",
     "url": "https://www.crm.cat/shaping-the-future-of-numerical-linear-algebra-in-europe-3/"
    }
-  ]
+  ],
+  "note": "registration extended to 13 Dec; contributed-talk slots and grants fully allocated"
  },
  {
   "name": "Due Giorni di Algebra Lineare Numerica e Applicazioni",
@@ -166,7 +120,7 @@
    {
     "type": "minisymposium",
     "label": "Minisymposium proposals",
-    "date": "2026-08-27",
+    "date": "2026-11-18",
     "url": "https://meetings.siam.org/start.cfm?CONFCODE=CSE27"
    },
    {
@@ -188,7 +142,6 @@
   "start": "2027-03-08",
   "end": "2027-03-12",
   "status": "confirmed",
-  "note": "dates marked preliminary on the official site",
   "deadlines": [
    {
     "type": "contributed",
@@ -257,6 +210,20 @@
   "deadlines": []
  },
  {
+  "name": "Midwest Numerical Analysis Day 2027",
+  "short": "Midwest NA Day 2027",
+  "url": "https://sites.google.com/oakland.edu/mwnaday2027",
+  "city": "Rochester, MI",
+  "country": "USA",
+  "lat": 42.67,
+  "lon": -83.22,
+  "start": "2027-05-21",
+  "end": "2027-05-22",
+  "status": "confirmed",
+  "note": "Oakland University; registration free but mandatory, opens early Dec 2026; no deadline published yet",
+  "deadlines": []
+ },
+ {
   "name": "SIAM Conference on Applied Linear Algebra",
   "short": "LA27",
   "url": "https://www.siam.org/conferences-events/siam-conferences/la27/",
@@ -271,13 +238,13 @@
    {
     "type": "minisymposium",
     "label": "Minisymposium, minisymposterium and minitutorial proposals",
-    "date": "2026-10-26",
+    "date": "2026-12-07",
     "url": "https://meetings.siam.org/start.cfm?CONFCODE=LA27"
    },
    {
     "type": "contributed",
     "label": "Contributed lectures, posters and minisymposium talk abstracts",
-    "date": "2026-11-23",
+    "date": "2026-12-07",
     "url": "https://meetings.siam.org/start.cfm?CONFCODE=LA27"
    },
    {
@@ -297,6 +264,98 @@
     "label": "Hotel reservation",
     "date": "2027-04-26",
     "url": "https://www.siam.org/conferences-events/siam-conferences/la27/"
+   }
+  ],
+  "note": "submission deadlines extended to 7 Dec 2026 (now closed); travel/registration/hotel dates not re-verified (siam.org blocks automated access)"
+ },
+ {
+  "name": "Kirkland65: Summer School and Birthday Conference",
+  "short": "Kirkland65",
+  "url": "https://sites.google.com/view/kirkland65/home",
+  "city": "Winnipeg",
+  "country": "Canada",
+  "lat": 49.81,
+  "lon": -97.13,
+  "start": "2027-05-31",
+  "end": "2027-06-06",
+  "status": "confirmed",
+  "note": "University of Manitoba; summer school 31 May-4 Jun, conference 5-6 Jun; ILAS-endorsed; registration opens early Jan 2027",
+  "deadlines": []
+ },
+ {
+  "name": "SIMAI 2027 Biennial Congress of the Italian Society for Applied and Industrial Mathematics",
+  "short": "SIMAI 2027",
+  "url": "https://simai2027.cimne.com/",
+  "city": "L'Aquila",
+  "country": "Italy",
+  "lat": 42.35,
+  "lon": 13.4,
+  "start": "2027-06-07",
+  "end": "2027-06-11",
+  "status": "confirmed",
+  "deadlines": [
+   {
+    "type": "minisymposium",
+    "label": "Minisymposium proposals",
+    "date": "2026-12-04",
+    "url": "https://simai2027.cimne.com/important_dates"
+   },
+   {
+    "type": "contributed",
+    "label": "Abstract submission",
+    "date": "2027-01-19",
+    "url": "https://simai2027.cimne.com/important_dates"
+   },
+   {
+    "type": "registration",
+    "label": "Early-bird and speaker registration",
+    "date": "2027-02-23",
+    "url": "https://simai2027.cimne.com/important_dates"
+   }
+  ]
+ },
+ {
+  "name": "16th International Conference on Large-Scale Scientific Computations",
+  "short": "LSSC'27",
+  "url": "https://parallel.bas.bg/Conferences/SciCom27/",
+  "city": "Sozopol",
+  "country": "Bulgaria",
+  "lat": 42.42,
+  "lon": 27.7,
+  "start": "2027-06-14",
+  "end": "2027-06-18",
+  "status": "confirmed",
+  "note": "NLA among the topics; special session on reliable approximate AMG",
+  "deadlines": [
+   {
+    "type": "minisymposium",
+    "label": "Special session proposals",
+    "date": "2026-09-30",
+    "url": "https://parallel.bas.bg/Conferences/SciCom27/dates.html"
+   },
+   {
+    "type": "contributed",
+    "label": "Abstract submission",
+    "date": "2027-01-15",
+    "url": "https://parallel.bas.bg/Conferences/SciCom27/dates.html"
+   },
+   {
+    "type": "registration",
+    "label": "Registration",
+    "date": "2027-03-01",
+    "url": "https://parallel.bas.bg/Conferences/SciCom27/dates.html"
+   },
+   {
+    "type": "other",
+    "label": "Full paper submission",
+    "date": "2027-03-01",
+    "url": "https://parallel.bas.bg/Conferences/SciCom27/dates.html"
+   },
+   {
+    "type": "registration",
+    "label": "Early-bird fee payment",
+    "date": "2027-05-15",
+    "url": "https://parallel.bas.bg/Conferences/SciCom27/dates.html"
    }
   ]
  },
@@ -342,26 +401,6 @@
   ]
  },
  {
-  "name": "18th Workshop on Numerical Ranges and Numerical Radii",
-  "short": "WONRA 2027",
-  "url": "https://www.isibang.ac.in/~soumyashant/wonra2027/index.html",
-  "city": "Bengaluru",
-  "country": "India",
-  "lat": 12.97,
-  "lon": 77.59,
-  "start": "2027-06-22",
-  "end": "2027-06-25",
-  "status": "confirmed",
-  "deadlines": [
-   {
-    "type": "registration",
-    "label": "Pre-registration",
-    "date": "2026-12-31",
-    "url": "https://www.isibang.ac.in/~soumyashant/wonra2027/registration.html"
-   }
-  ]
- },
- {
   "name": "31st Biennial Numerical Analysis Conference",
   "short": "Biennial NA (Strathclyde)",
   "url": "https://naconf.org.uk/",
@@ -388,6 +427,26 @@
   ]
  },
  {
+  "name": "18th Workshop on Numerical Ranges and Numerical Radii",
+  "short": "WONRA 2027",
+  "url": "https://www.isibang.ac.in/~soumyashant/wonra2027/index.html",
+  "city": "Bengaluru",
+  "country": "India",
+  "lat": 12.97,
+  "lon": 77.59,
+  "start": "2027-06-22",
+  "end": "2027-06-25",
+  "status": "confirmed",
+  "deadlines": [
+   {
+    "type": "registration",
+    "label": "Pre-registration",
+    "date": "2026-12-31",
+    "url": "https://www.isibang.ac.in/~soumyashant/wonra2027/registration.html"
+   }
+  ]
+ },
+ {
   "name": "11th International Conference on Matrix Analysis and Applications",
   "short": "ICMAA 2027",
   "url": "https://hacibayram.edu.tr/icmaa2027",
@@ -398,7 +457,7 @@
   "start": "2027-06-28",
   "end": "2027-06-30",
   "status": "tentative",
-  "note": "dates from ILAS-NET",
+  "note": "dates from ILAS-NET and the ILAS conferences page (ILAS-endorsed); official page does not show dates yet",
   "deadlines": []
  },
  {
@@ -462,6 +521,12 @@
     "label": "Pre-registration (talk title and abstract by email)",
     "date": "2027-01-15",
     "url": "https://sites.google.com/view/mao2027/pre-registration"
+   },
+   {
+    "type": "registration",
+    "label": "Registration (expected deadline)",
+    "date": "2027-03-15",
+    "url": "https://www.uni-corvinus.hu/main-page/about-the-university/departments/department-of-mathematics/workshop-on-matrices-and-operators-2027-mao-2027-at-corvinus-university-of-budapest-budapest-hungary-12-15-july-2027/?lang=en"
    }
   ]
  },
@@ -480,25 +545,25 @@
    {
     "type": "minisymposium",
     "label": "Minisymposium proposals",
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "url": "https://iciam2027.org/"
    },
    {
     "type": "contributed",
     "label": "Abstract submission",
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "url": "https://iciam2027.org/"
    },
    {
     "type": "grants",
     "label": "Grant application",
-    "date": "2026-12-07",
+    "date": "2026-12-14",
     "url": "https://iciam2027.org/about/grants/"
    },
    {
     "type": "registration",
     "label": "Early-bird registration",
-    "date": "2027-02-09",
+    "date": "2027-02-16",
     "url": "https://iciam2027.org/"
    },
    {
@@ -507,7 +572,8 @@
     "date": "2027-06-14",
     "url": "https://iciam2027.org/"
    }
-  ]
+  ],
+  "note": "abstract, minisymposium and grant deadlines extended to 14 Dec 2026"
  },
  {
   "name": "16th European Conference on Numerical Mathematics and Advanced Applications",
@@ -525,25 +591,25 @@
     "type": "minisymposium",
     "label": "Minisymposium proposals",
     "date": "2027-01-31",
-    "url": "https://www.enumath2027.eu/dates"
+    "url": "https://www.enumath2027.eu/important-dates"
    },
    {
     "type": "contributed",
     "label": "Abstract submission",
     "date": "2027-04-02",
-    "url": "https://www.enumath2027.eu/dates"
+    "url": "https://www.enumath2027.eu/important-dates"
    },
    {
     "type": "registration",
     "label": "Early-bird registration",
     "date": "2027-05-07",
-    "url": "https://www.enumath2027.eu/dates"
+    "url": "https://www.enumath2027.eu/important-dates"
    },
    {
     "type": "registration",
     "label": "Registration closes",
     "date": "2027-07-23",
-    "url": "https://www.enumath2027.eu/dates"
+    "url": "https://www.enumath2027.eu/important-dates"
    }
   ]
  },
@@ -570,6 +636,33 @@
     "label": "Abstract submission",
     "date": "2027-08-01",
     "url": "https://sim.mathematik.uni-halle.de/numdiff18/"
+   }
+  ]
+ },
+ {
+  "name": "3rd Workshop on Approximate Computing in Numerical Linear Algebra",
+  "short": "ApproxComp NLA 2027",
+  "url": "https://sites.google.com/view/approxcomputing27/",
+  "city": "Prague",
+  "country": "Czech Republic",
+  "lat": 50.08,
+  "lon": 14.42,
+  "start": "2027-09-20",
+  "end": "2027-09-22",
+  "status": "confirmed",
+  "note": "no registration fee; registration opens early 2027; follows the GAMM ANLA workshop in Berlin (preceding Thu-Fri)",
+  "deadlines": [
+   {
+    "type": "contributed",
+    "label": "Abstracts for contributed talks and posters",
+    "date": "2027-07-01",
+    "url": "https://sites.google.com/view/approxcomputing27/"
+   },
+   {
+    "type": "registration",
+    "label": "Registration",
+    "date": "2027-08-01",
+    "url": "https://sites.google.com/view/approxcomputing27/"
    }
   ]
  }
