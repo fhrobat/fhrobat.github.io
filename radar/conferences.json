@@ -1,25 +1,5 @@
 [
  {
-  "name": "30th International Conference on Domain Decomposition Methods",
-  "short": "DD30",
-  "url": "https://ingenieria.bogota.unal.edu.co/DD30/",
-  "city": "Bogotá",
-  "country": "Colombia",
-  "lat": 4.71,
-  "lon": -74.07,
-  "start": "2026-12-07",
-  "end": "2026-12-11",
-  "status": "confirmed",
-  "deadlines": [
-   {
-    "type": "registration",
-    "label": "Late registration and final payment",
-    "date": "2026-11-15",
-    "url": "https://ingenieria.bogota.unal.edu.co/DD30/dates/"
-   }
-  ]
- },
- {
   "name": "Joint Mathematics Meetings 2027 (ILAS invited address and special sessions)",
   "short": "JMM 2027",
   "url": "https://meetings.ams.org/math/jmm2027/cfp.cgi",
@@ -210,6 +190,27 @@
   "deadlines": []
  },
  {
+  "name": "Workshop on Spectral Graph Theory 2027",
+  "short": "WSGT 2027",
+  "url": "https://spectralgraphtheory.org/ed2027/",
+  "city": "Catas Altas (Santuário do Caraça)",
+  "country": "Brazil",
+  "lat": -20.09,
+  "lon": -43.49,
+  "start": "2027-05-17",
+  "end": "2027-05-21",
+  "status": "confirmed",
+  "note": "ILAS-endorsed; no registration page yet",
+  "deadlines": [
+   {
+    "type": "contributed",
+    "label": "Abstract submission (talk or poster)",
+    "date": "2027-01-24",
+    "url": "https://spectralgraphtheory.org/ed2027/submissions2027/"
+   }
+  ]
+ },
+ {
   "name": "Midwest Numerical Analysis Day 2027",
   "short": "Midwest NA Day 2027",
   "url": "https://sites.google.com/oakland.edu/mwnaday2027",
@@ -220,7 +221,7 @@
   "start": "2027-05-21",
   "end": "2027-05-22",
   "status": "confirmed",
-  "note": "Oakland University; registration free but mandatory, opens early Dec 2026; no deadline published yet",
+  "note": "Oakland University; registration free but mandatory, announced to open early Dec 2026 but not yet open on 12 Dec; no deadline published yet",
   "deadlines": []
  },
  {
