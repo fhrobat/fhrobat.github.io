@@ -404,7 +404,7 @@
  {
   "name": "31st Biennial Numerical Analysis Conference",
   "short": "Biennial NA (Strathclyde)",
-  "url": "https://naconf.org.uk/",
+  "url": "https://numericalconference.org/",
   "city": "Glasgow",
   "country": "UK",
   "lat": 55.86,
@@ -417,13 +417,13 @@
     "type": "minisymposium",
     "label": "Minisymposium proposals",
     "date": "2027-01-15",
-    "url": "https://naconf.org.uk/minisymposia.html"
+    "url": "https://numericalconference.org/minisymposia.html"
    },
    {
     "type": "contributed",
     "label": "Contributed talks and minisymposium abstracts",
     "date": "2027-02-28",
-    "url": "https://naconf.org.uk/contributed.html"
+    "url": "https://numericalconference.org/contributed.html"
    }
   ]
  },
