@@ -74,7 +74,7 @@
    {
     "type": "contributed",
     "label": "Abstract submission",
-    "date": "2026-12-15",
+    "date": "2026-12-23",
     "url": "https://events.dm.unipi.it/event/337/abstracts/"
    },
    {
@@ -84,6 +84,20 @@
     "url": "https://events.dm.unipi.it/event/337/registrations/"
    }
   ]
+ },
+ {
+  "name": "Winter School on Hierarchical Matrices 2027",
+  "short": "H-matrix Winter School 2027",
+  "url": "https://www.csc.uni-kiel.de/de/veranstaltungen/winter-school-on-hierarchical-matrices-2027/announcement",
+  "city": "Kiel",
+  "country": "Germany",
+  "lat": 54.32,
+  "lon": 10.14,
+  "start": "2027-02-15",
+  "end": "2027-02-19",
+  "status": "confirmed",
+  "note": "Kiel University; free participation, register by email (no deadline published)",
+  "deadlines": []
  },
  {
   "name": "SIAM Conference on Computational Science and Engineering",
@@ -222,6 +236,20 @@
   "end": "2027-05-22",
   "status": "confirmed",
   "note": "Oakland University; registration free but mandatory, announced to open early Dec 2026 but not yet open on 12 Dec; no deadline published yet",
+  "deadlines": []
+ },
+ {
+  "name": "SIAM Workshop: An Introduction to Tensor Decompositions for Data Science",
+  "short": "Tensor workshop @ LA27",
+  "url": "https://www.siam.org/conferences-events/workshops/an-introduction-to-tensor-decompositions-for-data-science/",
+  "city": "Long Beach",
+  "country": "USA",
+  "lat": 33.77,
+  "lon": -118.19,
+  "start": "2027-05-23",
+  "end": "2027-05-23",
+  "status": "confirmed",
+  "note": "one-day workshop (Ballard, Kolda) the day before LA27; registration opens March 2027",
   "deadlines": []
  },
  {
@@ -493,6 +521,12 @@
    },
    {
     "type": "contributed",
+    "label": "Individual minisymposium talk submission",
+    "date": "2027-01-22",
+    "url": "https://pasc-conference.org/editions/pasc27/submission/guidelines-for-minisymposia/"
+   },
+   {
+    "type": "contributed",
     "label": "Poster submission",
     "date": "2027-01-31",
     "url": "https://pasc-conference.org/editions/pasc27/submission/guidelines-for-pasc-posters/"
@@ -502,6 +536,12 @@
     "label": "Abstracts of minisymposium speakers",
     "date": "2027-03-20",
     "url": "https://pasc-conference.org/editions/pasc27/submission/guidelines-for-minisymposia/"
+   },
+   {
+    "type": "grants",
+    "label": "Student travel grant application",
+    "date": "2027-04-02",
+    "url": "https://pasc-conference.org/editions/pasc27"
    }
   ]
  },
