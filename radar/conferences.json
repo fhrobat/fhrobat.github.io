@@ -409,6 +409,20 @@
   ]
  },
  {
+  "name": "Structural Dynamical Systems: Computational Aspects (workshop and summer school)",
+  "short": "SDS 2027",
+  "url": "https://sites.google.com/view/sds2027/home",
+  "city": "Monopoli",
+  "country": "Italy",
+  "lat": 40.95,
+  "lon": 17.3,
+  "start": "2027-06-15",
+  "end": "2027-06-17",
+  "status": "confirmed",
+  "note": "minicourses on data-driven reduced-order models, numerical analysis on quantum computers and rigorous numerics; no registration details or deadlines published yet",
+  "deadlines": []
+ },
+ {
   "name": "IMA Leslie Fox Prize for Numerical Analysis 2027",
   "short": "Fox Prize 2027",
   "url": "https://ima.org.uk/about-us/medals-and-awards/ima-leslie-fox-prize-for-numerical-analysis/ima-leslie-fox-prize-2027-call-for-papers.html",
@@ -486,8 +500,21 @@
   "start": "2027-06-28",
   "end": "2027-06-30",
   "status": "tentative",
-  "note": "dates from ILAS-NET and the ILAS conferences page (ILAS-endorsed); official page does not show dates yet",
-  "deadlines": []
+  "note": "conference dates from ILAS-NET and the ILAS conferences page (ILAS-endorsed); official site lists deadlines but not the conference dates yet",
+  "deadlines": [
+   {
+    "type": "registration",
+    "label": "Early registration fee",
+    "date": "2027-05-10",
+    "url": "https://hacibayram.edu.tr/icmaa2027/important-dates?lang=en-US"
+   },
+   {
+    "type": "contributed",
+    "label": "Abstract submission",
+    "date": "2027-06-05",
+    "url": "https://hacibayram.edu.tr/icmaa2027/important-dates?lang=en-US"
+   }
+  ]
  },
  {
   "name": "Platform for Advanced Scientific Computing Conference",
@@ -542,6 +569,18 @@
     "label": "Student travel grant application",
     "date": "2027-04-02",
     "url": "https://pasc-conference.org/editions/pasc27"
+   },
+   {
+    "type": "registration",
+    "label": "Early and presenter registration",
+    "date": "2027-05-10",
+    "url": "https://pasc-conference.org/pasc27/registration/attendance-rates/"
+   },
+   {
+    "type": "registration",
+    "label": "Registration closes",
+    "date": "2027-06-11",
+    "url": "https://pasc-conference.org/pasc27/registration/attendance-rates/"
    }
   ]
  },
