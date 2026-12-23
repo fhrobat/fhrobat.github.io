@@ -312,6 +312,27 @@
   "deadlines": []
  },
  {
+  "name": "Numerical Linear Algebra, Systems Theory, and Beyond: Celebrating Peter Benner's Contributions",
+  "short": "Benner conference 2027",
+  "url": "https://indico3.mpi-magdeburg.mpg.de/event/72/",
+  "city": "Magdeburg",
+  "country": "Germany",
+  "lat": 52.12,
+  "lon": 11.63,
+  "start": "2027-06-02",
+  "end": "2027-06-04",
+  "status": "confirmed",
+  "note": "Gesellschaftshaus Magdeburg; abstract submission opens 24 Feb 2027; no registration form published yet",
+  "deadlines": [
+   {
+    "type": "contributed",
+    "label": "Abstract submission",
+    "date": "2027-05-10",
+    "url": "https://indico3.mpi-magdeburg.mpg.de/event/72/abstracts/"
+   }
+  ]
+ },
+ {
   "name": "SIMAI 2027 Biennial Congress of the Italian Society for Applied and Industrial Mathematics",
   "short": "SIMAI 2027",
   "url": "https://simai2027.cimne.com/",
@@ -467,7 +488,8 @@
     "date": "2027-02-28",
     "url": "https://numericalconference.org/contributed.html"
    }
-  ]
+  ],
+  "note": "registration open (GBP 400, students 300); no registration deadline published"
  },
  {
   "name": "18th Workshop on Numerical Ranges and Numerical Radii",
