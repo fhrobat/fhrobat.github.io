@@ -2,15 +2,15 @@
  {
   "name": "Joint Mathematics Meetings 2027 (ILAS invited address and special sessions)",
   "short": "JMM 2027",
-  "url": "https://meetings.ams.org/math/jmm2027/cfp.cgi",
+  "url": "https://jointmathematicsmeetings.org/jmm",
   "city": "Chicago",
   "country": "USA",
   "lat": 41.88,
   "lon": -87.63,
   "start": "2027-01-12",
   "end": "2027-01-15",
-  "status": "tentative",
-  "note": "dates from ILAS-NET",
+  "status": "confirmed",
+  "note": "ILAS address and special sessions; registration open",
   "deadlines": [
    {
     "type": "contributed",
@@ -122,6 +122,18 @@
     "label": "Contributed talks, posters and minisymposium talks",
     "date": "2026-08-27",
     "url": "https://meetings.siam.org/start.cfm?CONFCODE=CSE27"
+   },
+   {
+    "type": "registration",
+    "label": "Early registration",
+    "date": "2027-01-29",
+    "url": "https://www.siam.org/conferences-events/siam-conferences/cse27/registration/"
+   },
+   {
+    "type": "registration",
+    "label": "Hotel reservation",
+    "date": "2027-01-29",
+    "url": "https://www.siam.org/conferences-events/siam-conferences/cse27/lodging-support/hotel-transportation/"
    }
   ]
  },
@@ -235,7 +247,7 @@
   "start": "2027-05-21",
   "end": "2027-05-22",
   "status": "confirmed",
-  "note": "Oakland University; registration free but mandatory, announced to open early Dec 2026 but not yet open on 12 Dec; no deadline published yet",
+  "note": "Oakland University; registration free but mandatory, announced to open early Dec 2026 but not yet open on 24 Dec; no deadline published yet",
   "deadlines": []
  },
  {
@@ -295,7 +307,7 @@
     "url": "https://www.siam.org/conferences-events/siam-conferences/la27/"
    }
   ],
-  "note": "submission deadlines extended to 7 Dec 2026 (now closed); travel/registration/hotel dates not re-verified (siam.org blocks automated access)"
+  "note": "submission deadlines extended to 7 Dec 2026 (now closed); registration opens March 2027"
  },
  {
   "name": "Kirkland65: Summer School and Birthday Conference",
@@ -740,6 +752,20 @@
     "url": "https://sim.mathematik.uni-halle.de/numdiff18/"
    }
   ]
+ },
+ {
+  "name": "Sparse Days 2027",
+  "short": "Sparse Days 2027",
+  "url": "https://sparsedays.cerfacs.fr/en/home/",
+  "city": "Toulouse",
+  "country": "France",
+  "lat": 43.6,
+  "lon": 1.45,
+  "start": "2027-09-14",
+  "end": "2027-09-15",
+  "status": "tentative",
+  "note": "at ENSEEIHT; dates from the organizers' save-the-date in NA Digest (Dec 2026), website not updated for 2027 yet",
+  "deadlines": []
  },
  {
   "name": "3rd Workshop on Approximate Computing in Numerical Linear Algebra",
