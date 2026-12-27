@@ -619,6 +619,20 @@
   ]
  },
  {
+  "name": "Functional Analysis, Approximation Theory and Numerical Analysis",
+  "short": "FAATNA27",
+  "url": "https://faatna27.unibas.it/",
+  "city": "Matera",
+  "country": "Italy",
+  "lat": 40.67,
+  "lon": 16.6,
+  "start": "2027-07-06",
+  "end": "2027-07-09",
+  "status": "confirmed",
+  "note": "special session on Numerical Linear Algebra and Applications (Mastronardi, Van Barel); abstract submission opens 1 Jan 2027, no deadlines published yet",
+  "deadlines": []
+ },
+ {
   "name": "2027 Workshop on Matrices and Operators",
   "short": "MAO 2027",
   "url": "https://sites.google.com/view/mao2027/home",
