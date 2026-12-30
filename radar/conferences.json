@@ -202,6 +202,33 @@
   ]
  },
  {
+  "name": "5th Workshop on Optimal Control of Dynamical Systems and Applications",
+  "short": "Optimal Control & DS 2027",
+  "url": "https://indico.mathos.hr/event/18/",
+  "city": "Bale",
+  "country": "Croatia",
+  "lat": 45.04,
+  "lon": 13.79,
+  "start": "2027-05-10",
+  "end": "2027-05-13",
+  "status": "confirmed",
+  "note": "University of Osijek, at Camping Mon Perin; NLA and model order reduction among the topics; registration open",
+  "deadlines": [
+   {
+    "type": "contributed",
+    "label": "Abstract submission",
+    "date": "2027-01-15",
+    "url": "https://indico.mathos.hr/event/18/page/34-registration-and-abstract-information"
+   },
+   {
+    "type": "registration",
+    "label": "Early-bird registration payment",
+    "date": "2027-03-15",
+    "url": "https://indico.mathos.hr/event/18/page/34-registration-and-abstract-information"
+   }
+  ]
+ },
+ {
   "name": "ICERM Workshop: Numerical Linear Algebra in the Era of AI",
   "short": "ICERM NLA & AI",
   "url": "https://icerm.brown.edu/program/topical_workshop/tw-27-eai",
@@ -247,7 +274,7 @@
   "start": "2027-05-21",
   "end": "2027-05-22",
   "status": "confirmed",
-  "note": "Oakland University; registration free but mandatory, announced to open early Dec 2026 but not yet open on 24 Dec; no deadline published yet",
+  "note": "Oakland University; registration free but mandatory, announced to open early Dec 2026 but not yet open on 30 Dec; no deadline published yet",
   "deadlines": []
  },
  {
@@ -602,7 +629,13 @@
     "type": "grants",
     "label": "Student travel grant application",
     "date": "2027-04-02",
-    "url": "https://pasc-conference.org/editions/pasc27"
+    "url": "https://pasc-conference.org/pasc27/about/student-travel-grants/"
+   },
+   {
+    "type": "grants",
+    "label": "Early career travel grant application",
+    "date": "2027-04-02",
+    "url": "https://pasc-conference.org/pasc27/about/early-career-travel-grants/"
    },
    {
     "type": "registration",
